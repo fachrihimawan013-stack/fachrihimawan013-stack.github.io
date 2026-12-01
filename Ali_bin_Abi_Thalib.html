@@ -1,0 +1,758 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Ali bin Abi Thalib: Gerbang Ilmu, Singa Allah, dan Ujian Kepemimpinan</title>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Cinzel:wght@600&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+html,body{height:100%;background:#000;color:#f3ead6;font-family:Lato,system-ui,sans-serif;overflow:hidden}
+#d{position:fixed;inset:0;background:#000}
+.s{position:absolute;inset:0;display:flex;flex-direction:column;opacity:0;visibility:hidden;transition:opacity .6s,visibility .6s;background:linear-gradient(180deg,var(--a),var(--b));padding:max(6vh,env(safe-area-inset-top)) 7vw 14vh;overflow:hidden}
+.s.on{opacity:1;visibility:visible}
+.s:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#000b 0,#0000 64%);z-index:1}
+.sc{position:absolute;inset:0;width:100%;height:100%;z-index:0;transform-origin:50% 100%}
+.tx{position:relative;z-index:2;max-width:min(64vw,780px);max-height:80vh;overflow-y:auto;scrollbar-width:none}
+.k{color:#e3b55b;font-size:clamp(.75rem,1.2vw,.95rem);font-weight:400;margin-bottom:1.2vh}
+h2{font:600 clamp(1.5rem,3.4vw,2.9rem)/1.15 Cinzel,Georgia,serif;color:#fff3d6;text-shadow:0 2px 20px #000a}
+.sub{font-weight:300;font-size:clamp(.95rem,1.7vw,1.4rem);color:#e3b55b;margin-top:1vh}
+ul{list-style:none;margin-top:2.4vh}
+li{position:relative;padding-left:1.4em;margin:1.1vh 0;font-size:clamp(.9rem,1.5vw,1.28rem);line-height:1.5;font-weight:300;text-shadow:0 1px 10px #000c}
+li:before{content:"◆";position:absolute;left:0;top:.35em;font-size:.7em;color:#e3b55b}
+li b{color:#f6d27a;font-weight:700}
+.q{margin-top:2vh;padding-left:1em;border-left:3px solid #e3b55b;font:italic 400 clamp(.95rem,1.6vw,1.3rem)/1.5 Georgia,serif;color:#ffe3a0}
+.ar{font:700 clamp(3rem,10vw,7.5rem)/1.2 Amiri,serif;color:#e3b55b;text-shadow:0 0 34px #e3b55b99}
+.cov{align-items:center;justify-content:center;text-align:center;padding-bottom:10vh}
+.cov:before{background:radial-gradient(#000a,#0000 70%)}
+.cov .tx{max-width:none}
+.cov h2{font-size:clamp(2rem,6vw,5rem)}
+.cov li{padding:0;text-align:center}.cov li:before{display:none}
+.rt{stroke-dasharray:1;stroke-dashoffset:1}
+.dot{opacity:0}
+nav{position:fixed;right:max(2vw,env(safe-area-inset-right));bottom:max(2vh,env(safe-area-inset-bottom));z-index:9;display:flex;gap:.5rem;align-items:center;font-size:.85rem;color:#e3b55b}
+nav button{width:2.4rem;height:2.4rem;border-radius:50%;border:1px solid #e3b55b77;background:#000a;color:#e3b55b;font-size:1.1rem;cursor:pointer}
+nav button:hover,nav button:focus-visible{background:#e3b55b;color:#111;outline:none}
+#pg{position:fixed;left:0;bottom:0;height:3px;background:#e3b55b;z-index:9;transition:width .5s}
+@media(max-width:700px){.tx{max-width:100%}.s{padding:6vh 6vw 13vh}}
+@keyframes fi{from{opacity:0}}
+@keyframes wp{from{clip-path:inset(0 100% 0 0)}}
+@keyframes wu{from{clip-path:inset(100% 0 0 0)}}
+@keyframes sp{from{clip-path:inset(0 50%)}}
+@keyframes ps{from{transform:translateX(100%)}}
+@keyframes fl{from{opacity:0;transform:translateY(6vh)}}
+@keyframes up{from{opacity:0;transform:translateY(2.5vh)}}
+@keyframes pr{from{opacity:0;transform:translateX(12vw)}}
+@keyframes ap{from{opacity:0}to{opacity:1}}
+@keyframes zi{to{transform:scale(1.14)}}
+@keyframes zo{from{transform:scale(1.3)}}
+@keyframes pu{from{text-shadow:0 0 3px #e3b55b22}to{text-shadow:0 0 22px #e3b55bee}}
+@keyframes dr{to{stroke-dashoffset:0}}
+@keyframes o1{from{transform:translateX(-110px)}}
+@keyframes o2{from{transform:translateX(110px)}}
+.on.f-fi{animation:fi 1.2s both}
+.on.f-wp{animation:wp 1s ease-out both}
+.on.f-wu{animation:wu .7s ease-out both}
+.on.f-sp{animation:sp 1s ease-in-out both}
+.on.f-ps{animation:ps .8s cubic-bezier(.2,.8,.2,1) both}
+.on.f-fl{animation:fl 1.1s ease-out both}
+.on.f-bk{animation:fi 2.4s both}
+.zi.on .sc{animation:zi 16s linear both}
+.zo.on .sc{animation:zo 14s ease-out both}
+.on .k{animation:up .8s both}
+.on h2{animation:up .9s .15s both}
+.on .sub{animation:up .9s .3s both}
+.on .ar{animation:up 1.4s .1s both}
+.on li{animation:up .8s both;animation-delay:calc(.5s + var(--n)*.4s)}
+.on.ap li{animation:ap .01s both;animation-delay:calc(1s + var(--n)*1.3s)}
+.on.pu li{animation:pr .7s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(.5s + var(--n)*.9s)}
+.on.sl li{animation:up 1.8s both;animation-delay:calc(1.4s + var(--n)*1.6s)}
+.on.fin .q{animation:up 1s 1.8s both,pu 3s 2.8s infinite alternate}
+.on .rt{animation:dr 5s .6s linear both}
+.on .dot{animation:ap .01s .6s both}
+.on .o1{animation:o1 3s .8s ease-out both}
+.on .o2{animation:o2 3s .8s ease-out both}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-delay:0s!important;transition-duration:.01s!important}}
+
+/* tampilan padat */
+#d{background:#000}
+#d{inset:auto;left:50%;top:50%;width:1280px;height:720px;transform:translate(-50%,-50%) scale(var(--z,1));overflow:hidden}
+.s{padding:38px 56px 56px}
+.s:before{background:linear-gradient(180deg,#000a,#0007 60%,#000b)}
+.s:after{content:"";position:absolute;inset:14px;border:1px solid #e3b55b55;border-radius:14px;z-index:1;pointer-events:none}
+.sc{opacity:.55}.cov .sc{opacity:1}
+.tx{max-width:none;max-height:none;height:100%;width:100%;display:flex;flex-direction:column;overflow:visible}
+.k{font-size:15px;margin-bottom:4px}
+h2{font-size:36px}
+.sub{font-size:20px;margin-top:6px}
+.body{display:grid;grid-template-columns:1fr 360px;gap:20px;margin-top:18px;flex:1;min-height:0}
+.body.one{grid-template-columns:1fr}
+ul{margin:0;padding:0;display:flex;flex-direction:column;gap:9px}
+li{flex:1;display:flex;align-items:center;margin:0;padding:6px 16px 6px 38px;font-size:18px;line-height:1.4;background:#0008;border:1px solid #e3b55b33;border-radius:10px}
+li>span{display:block}
+li:before{left:16px;top:50%;transform:translateY(-50%)}
+
+aside{background:linear-gradient(160deg,#2a2010ee,#0d0b08ee);border:1px solid #e3b55b88;border-radius:12px;padding:16px 20px;display:flex;flex-direction:column;animation-duration:1s}
+aside h3{font:600 19px Cinzel,Georgia,serif;color:#f6d27a;border-bottom:1px solid #e3b55b66;padding-bottom:9px}
+dl{flex:1;display:flex;flex-direction:column;justify-content:space-evenly}
+dt{font-size:13px;color:#e3b55b}
+dd{font-size:17px;line-height:1.35}
+.q{margin-top:12px;padding:10px 18px;border-left:4px solid #e3b55b;background:#e3b55b1f;border-radius:0 10px 10px 0;font-size:18px}
+.q strong{font-style:normal;color:#e3b55b;margin-right:8px}
+.on aside,.on .q{animation:up .8s .8s both}
+.on.fin .q{animation:up 1s 1.8s both}
+.on li{animation-delay:calc(.3s + var(--n)*.2s)!important}
+.cov{padding:50px 60px 70px}
+.cov .tx{justify-content:center;align-items:center}
+.cov h2{font-size:68px}.cov .ar{font-size:100px}.cov .sub{font-size:26px}
+.cov ul{margin-top:24px;gap:6px}.cov li{flex:none;background:none;border:0;justify-content:center;padding:0;font-size:20px}
+@media(max-width:700px) and (orientation:portrait){
+#d{inset:0;left:0;top:0;width:auto;height:auto;transform:none}
+.s{padding:30px 24px 70px}.tx{overflow-y:auto}
+.body,.body.one{display:block;flex:none}li{margin-bottom:8px;font-size:15px}aside{margin-top:6px}dl>div{margin-top:8px}
+h2{font-size:26px}.cov h2{font-size:38px}.q{flex:none}}
+.cov .body{display:block;flex:none;margin:0}
+</style>
+</head>
+<body>
+<div id="d"></div>
+<div id="pg"></div>
+<nav aria-label="Navigasi slide"><button id="pv" aria-label="Sebelumnya">‹</button><span id="ct"></span><button id="nx" aria-label="Berikutnya">›</button><button id="fs" aria-label="Layar penuh">⛶</button></nav>
+<script>
+const R=(()=>{let s=7;return()=>(s=s*16807%2147483647)/2147483647})();
+const df=`<defs>${[["w","#ffd27a"],["r","#ff5a3c"],["b","#bcd4ff"]].map(([i,c])=>`<radialGradient id="g${i}"><stop offset="0" stop-color="${c}" stop-opacity=".85"/><stop offset="1" stop-color="${c}" stop-opacity="0"/></radialGradient>`).join("")}</defs>`;
+const gl=(x,y,r,c,o=1)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="url(#g${c})" opacity="${o}"/>`;
+const dn=(a,b,y=400)=>`<path d="M0 ${y}Q250 ${y-60} 500 ${y-10}T1000 ${y-30}V500H0Z" fill="${a}"/><path d="M0 ${y+50}Q300 ${y} 640 ${y+35}T1000 ${y+20}V500H0Z" fill="${b}"/>`;
+const st=n=>{let o="";for(let i=0;i<n;i++)o+=`<circle cx="${R()*1000|0}" cy="${R()*230|0}" r="${(R()*1.6+.4).toFixed(1)}" fill="#fff" opacity="${(R()*.6+.3).toFixed(2)}"/>`;return o};
+const rc=(x,y,w,h,f,x2="")=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" ${x2}/>`;
+const SC={
+night:()=>st(80)+gl(500,390,320,"w",.8)+`<circle cx="500" cy="395" r="46" fill="#ffd98a" opacity=".9"/>`+dn("#16213f","#080d1c"),
+kaaba:()=>gl(500,400,330,"w",.9)+dn("#3a2a3a","#1b1424",410)+rc(430,300,140,120,"#0a0a0f")+rc(430,326,140,9,"#c9a24a")+rc(488,366,24,54,"#c9a24a",'opacity=".7"'),
+room:()=>rc(0,250,1000,250,"#060a0b")+rc(700,60,180,280,"#16283a",'stroke="#4a5a68" stroke-width="6"')+`<path d="M790 60V340M700 200H880" stroke="#4a5a68" stroke-width="5"/>`+gl(790,150,110,"b",.8)+`<path d="M783 330L790 110 797 330Z" fill="#000" opacity=".9"/>`+rc(770,326,40,6,"#000")+`<path d="M80 460V390Q150 335 280 355T520 390V460Z" fill="#1f6a43"/><ellipse cx="150" cy="378" rx="50" ry="18" fill="#d9d2bc" opacity=".8"/>`+rc(60,440,480,30,"#2a1a10"),
+arch:()=>rc(0,440,1000,60,"#0b1426")+[0,1,2,3,4].map(i=>{const x=50+i*200;return `<path d="M${x} 440V330Q${x+75} 230 ${x+150} 330V440" fill="none" stroke="#e3b55b" stroke-width="5" opacity=".45"/>`}).join("")+`<g class="o1">${gl(440,340,95,"w")}<circle cx="455" cy="340" r="13" fill="#fff3c4"/></g><g class="o2">${gl(560,340,95,"b")}<circle cx="545" cy="340" r="13" fill="#eaf2ff"/></g>`+`<rect x="420" y="405" width="160" height="22" rx="10" fill="#e8d8b0"/><path d="M600 415L690 360" stroke="#e8d8b0" stroke-width="5"/>`,
+fort:()=>gl(500,340,330,"r",.7)+rc(240,300,520,200,"#2a1712")+rc(140,250,120,250,"#331c15")+rc(740,250,120,250,"#331c15")+[...Array(11)].map((_,i)=>rc(240+i*47,284,26,16,"#2a1712")).join("")+[0,1,2].map(i=>rc(140+i*46,234,28,16,"#331c15")+rc(740+i*46,234,28,16,"#331c15")).join("")+`<path d="M425 500V380Q500 300 575 380V500Z" fill="#070304"/><g style="filter:drop-shadow(0 0 12px #ffd27a)"><path d="M488 420L494 250L500 214L506 250L512 420Z" fill="#ffe6a0"/><rect x="476" y="418" width="48" height="7" rx="3" fill="#ffe6a0"/></g>`,
+majlis:()=>rc(0,260,1000,240,"#1a1409")+[250,500,750].map(x=>gl(x,200,80,"w",.7)+`<circle cx="${x}" cy="200" r="11" fill="#ffd98a"/><path d="M${x} 130V190" stroke="#8a6a30"/>`).join("")+[330,500,670].map(x=>`<circle cx="${x}" cy="300" r="24" fill="#07080a"/><path d="M${x-48} 390Q${x} 310 ${x+48} 390Z" fill="#07080a"/>`).join("")+rc(200,388,600,22,"#5a3a1e")+rc(230,410,18,80,"#4a2e18")+rc(752,410,18,80,"#4a2e18")+[...Array(8)].map((_,i)=>rc(290+i*55,372,40,16,["#7a2a2a","#2a4a7a","#2a6a4a","#8a6a2a"][i%4])).join(""),
+map:()=>rc(0,230,1000,270,"#0b2a36",'opacity=".6"')+`<path d="M600 500Q700 430 780 400T980 350V500Z" fill="#1d5a78" opacity=".8"/><g fill="#9fd3a0">${rc(100,360,80,50,"#9fd3a0")}<path d="M110 360Q140 320 170 360Z"/></g><g fill="#d8b878">${rc(800,310,120,70,"#d8b878")}<path d="M810 310Q860 245 910 310Z"/>${rc(920,260,14,120,"#d8b878")}<path d="M918 260L927 242 936 260Z"/>${rc(790,330,14,50,"#d8b878")}</g><text x="140" y="445" fill="#e8dcc0" font-size="26" text-anchor="middle" font-family="Lato,sans-serif">Madinah</text><text x="860" y="415" fill="#e8dcc0" font-size="26" text-anchor="middle" font-family="Lato,sans-serif">Kufah</text><path class="rt" pathLength="1" d="M150 370C330 470 560 190 830 290" fill="none" stroke="#ffd27a" stroke-width="5"/><circle class="dot" r="10" fill="#fff3c4"><animateMotion begin="indefinite" dur="5s" fill="freeze" path="M150 370C330 470 560 190 830 290"/></circle>`,
+desert:()=>gl(500,350,420,"w",.4)+dn("#6a4524","#3a2412")+`<ellipse cx="300" cy="385" rx="260" ry="30" fill="#e8b878" opacity=".18"/><ellipse cx="780" cy="425" rx="220" ry="26" fill="#e8b878" opacity=".16"/><g fill="#1a0f0a"><ellipse cx="620" cy="360" rx="78" ry="32"/><path d="M690 348Q735 300 748 270L770 276Q760 310 720 366Z"/><ellipse cx="772" cy="272" rx="18" ry="10"/>${[560,590,650,680].map(x=>rc(x,380,10,55,"#1a0f0a")).join("")}${rc(578,296,70,52,"#2a1a12",'rx="14"')}<path d="M572 300Q613 258 654 300Z"/></g>`,
+sunset:()=>gl(500,390,360,"r",.9)+`<circle cx="500" cy="400" r="62" fill="#ff7a45"/><path d="M0 410Q250 390 500 410T1000 405V500H0Z" fill="#3a0e18"/><path d="M0 450Q250 432 500 450T1000 445V500H0Z" fill="#240910"/>`+[200,350,650,800].map(x=>`<path d="M${x} 470V250" stroke="#0c0405" stroke-width="5"/><path d="M${x} 232l-9 26h18z" fill="#0c0405"/>`).join("")+`<path d="M500 470V234" stroke="#0c0405" stroke-width="5"/>`+gl(500,215,60,"w",.8)+rc(478,196,44,38,"#f3e6c4",'rx="3"')+`<path d="M500 196V234" stroke="#c9a24a" stroke-width="3"/>`,
+clouds:()=>`<ellipse cx="200" cy="170" rx="240" ry="50" fill="#05070c" opacity=".6"/><ellipse cx="700" cy="140" rx="300" ry="55" fill="#05070c" opacity=".6"/><path d="M0 420Q300 380 600 420T1000 400V500H0Z" fill="#1a2840"/>`+rc(220,330,560,14,"#6a7384")+rc(240,330,16,100,"#6a7384")+rc(744,330,16,100,"#6a7384")+`<path d="M256 430Q500 300 744 430" fill="none" stroke="#6a7384" stroke-width="12"/><ellipse cx="500" cy="440" rx="480" ry="22" fill="#8a94a8" opacity=".15"/>`,
+mosque:()=>rc(0,230,1000,270,"#0c0f1a")+`<path d="M760 120L1000 120L1000 450L700 450Z" fill="#ffd9a0" opacity=".12"/>`+gl(400,300,70,"w",.5)+gl(200,300,60,"w",.4)+`<circle cx="400" cy="300" r="8" fill="#ffcf7a"/><circle cx="200" cy="300" r="7" fill="#ffcf7a"/>`+[0,1,2,3,4,5].map(i=>{const x=70+i*170;return rc(x,230,40,220,"#05060b")+`<path d="M${x+40} 300Q${x+105} 220 ${x+170} 300" fill="none" stroke="#1a2030" stroke-width="5"/>`}).join("")+rc(0,450,1000,50,"#0a0c12"),
+dawn:()=>[...Array(16)].map((_,i)=>{const a=-Math.PI+i*Math.PI/15;return `<path d="M500 395L${(500+Math.cos(a)*800)|0} ${(395+Math.sin(a)*800)|0}" stroke="#ffd27a" opacity=".12" stroke-width="10"/>`}).join("")+gl(500,400,430,"w")+`<circle cx="500" cy="395" r="70" fill="#ffe0a0"/>`+dn("#8a5a2a","#3a2410",420)+`<text x="790" y="260" text-anchor="middle" font-family="Amiri,serif" font-size="72" fill="#f6d27a" opacity=".65">العلم والعدل</text>`
+};
+const S=[
+{
+"f": "fi",
+"c": "cov zi",
+"a": "#050816",
+"b": "#14224a",
+"sc": "night",
+"k": "Biografi Khulafaur Rasyidin",
+"t": "Ali bin Abi Thalib",
+"p": [
+"Sepupu, menantu, dan sahabat terdekat Rasulullah SAW",
+"Khalifah keempat (35–40 H / 656–661 M), dari Ka’bah hingga Kufah"
+],
+"box": null,
+"ib": null,
+"ar": "أسد الله",
+"st": "Gerbang Ilmu, Singa Allah, dan Ujian Kepemimpinan"
+},
+{
+"f": "wp",
+"c": "",
+"a": "#0d1330",
+"b": "#3a2a45",
+"sc": "night",
+"k": "Mengenal sosok",
+"t": "Profil Singkat",
+"p": [
+"<b>Nama</b> Ali bin Abi Thalib bin Abdul Muththalib, dari Bani Hasyim, Quraisy",
+"<b>Orang tua</b> Abu Thalib (paman Nabi) dan Fatimah binti Asad",
+"<b>Kunyah</b> Abul Hasan, juga Abu Turab (“bapak tanah”), panggilan sayang dari Nabi SAW",
+"<b>Julukan</b> Asadullah (Singa Allah), Haidar, Al-Murtadha (yang diridai)",
+"<b>Doa khusus</b> sering disebut <i>karramallahu wajhah</i>, “semoga Allah memuliakan wajahnya”"
+],
+"box": [
+"Data penting",
+[
+[
+"Lahir",
+"± 600 M di Makkah"
+],
+[
+"Masuk Islam",
+"usia ± 10 tahun"
+],
+[
+"Menjadi khalifah",
+"35 H / 656 M"
+],
+[
+"Wafat",
+"40 H / 661 M"
+],
+[
+"Usia",
+"± 63 tahun"
+]
+]
+],
+"ib": "Nasab yang mulia disempurnakan dengan iman, ilmu, dan amal."
+},
+{
+"f": "wp",
+"c": "",
+"a": "#0d1330",
+"b": "#3a2a45",
+"sc": "kaaba",
+"k": "Awal kehidupan",
+"t": "Kelahiran dan Masa Kecil",
+"p": [
+"Menurut riwayat yang masyhur, lahir pada <b>13 Rajab</b> di dalam Ka’bah",
+"Saat Makkah dilanda paceklik, Nabi SAW <b>mengasuh Ali</b> untuk meringankan beban Abu Thalib",
+"Tumbuh di rumah Nabi SAW dan Khadijah RA, meneladani akhlak beliau secara langsung",
+"Anak pertama yang memeluk Islam, termasuk <i>As-Sabiqunal Awwalun</i>",
+"Tidak pernah menyembah berhala sepanjang hidupnya"
+],
+"box": [
+"Orang pertama yang beriman",
+[
+[
+"Wanita",
+"Khadijah RA"
+],
+[
+"Pria dewasa",
+"Abu Bakar RA"
+],
+[
+"Anak-anak",
+"Ali RA"
+],
+[
+"Bekas budak",
+"Zaid bin Haritsah RA"
+]
+]
+],
+"ib": "Lingkungan dan pendidikan sejak kecil membentuk kepribadian seseorang."
+},
+{
+"f": "fi",
+"c": "ap",
+"a": "#04060d",
+"b": "#0e1a1c",
+"sc": "room",
+"k": "Malam hijrah",
+"t": "Pengorbanan di Malam Hijrah",
+"p": [
+"Kaum Quraisy berencana membunuh Nabi SAW dengan melibatkan pemuda dari berbagai kabilah",
+"Ali <b>tidur di ranjang Nabi SAW</b> dan memakai selimut beliau untuk mengecoh para pengepung",
+"Ia siap menanggung risiko ditebas pedang demi keselamatan Rasulullah",
+"Menunaikan <b>amanah</b>: mengembalikan barang titipan penduduk Makkah kepada pemiliknya",
+"Setelah itu menyusul hijrah dan bertemu Nabi SAW di Quba"
+],
+"box": [
+"Catatan peristiwa",
+[
+[
+"Tahun",
+"622 M (awal hijrah)"
+],
+[
+"Usia Ali",
+"± 22 tahun"
+],
+[
+"Teman hijrah Nabi",
+"Abu Bakar RA"
+],
+[
+"Julukan",
+"Fida’i pertama"
+]
+]
+],
+"ib": "Berani berkorban dan tetap amanah, bahkan kepada orang yang memusuhi."
+},
+{
+"f": "fl",
+"c": "",
+"a": "#0a1428",
+"b": "#1a2b4a",
+"sc": "arch",
+"k": "Madinah",
+"t": "Pernikahan dengan Fatimah Az-Zahra",
+"p": [
+"Dipersaudarakan dengan Nabi SAW di Madinah",
+"Menikahi <b>Fatimah Az-Zahra</b> sekitar tahun 2 H, dengan mahar dari baju besinya",
+"Dikaruniai <b>Hasan, Husain, Zainab, dan Ummu Kultsum</b>",
+"Rumah tangganya sangat sederhana: Fatimah menggiling gandum sendiri, Ali bekerja mengangkut air",
+"Tidak menikahi wanita lain selama Fatimah masih hidup"
+],
+"box": [
+"Peran di Madinah",
+[
+[
+"Penulis",
+"wahyu dan surat Nabi"
+],
+[
+"Hudaibiyah (6 H)",
+"penulis perjanjian"
+],
+[
+"Tabuk (9 H)",
+"menjaga Madinah"
+],
+[
+"Yaman",
+"diutus berdakwah dan menjadi hakim"
+]
+]
+],
+"ib": "Keluarga yang bahagia dibangun dengan iman, kerja keras, dan kesederhanaan."
+},
+{
+"f": "fi",
+"c": "zi",
+"a": "#0b1230",
+"b": "#3a2a14",
+"sc": "night",
+"k": "Kedudukan di sisi Nabi",
+"t": "Keutamaan Ali bin Abi Thalib",
+"p": [
+"“Kedudukanmu di sisiku seperti Harun di sisi Musa, hanya saja tidak ada nabi sesudahku.” <i>(HR. Bukhari dan Muslim)</i>",
+"Di Khaibar, panji diserahkan kepada orang yang <b>mencintai Allah dan Rasul-Nya</b>, yaitu Ali <i>(HR. Bukhari dan Muslim)</i>",
+"Tidak mencintai Ali kecuali mukmin, dan tidak membencinya kecuali munafik <i>(HR. Muslim)</i>",
+"Termasuk <b>Ahlul Bait</b> yang diselimuti kain oleh Nabi SAW <i>(HR. Muslim)</i>",
+"Dijuluki <i>Babul Ilmi</i> (Gerbang Ilmu); ulama berbeda pendapat tentang kesahihan hadisnya"
+],
+"box": [
+"Keistimewaan",
+[
+[
+"Surga",
+"1 dari 10 sahabat yang dijamin"
+],
+[
+"Keahlian",
+"fikih, tafsir, peradilan"
+],
+[
+"Kemampuan",
+"fasih dan ahli pidato"
+],
+[
+"Sifat",
+"zuhud, berani, adil"
+]
+]
+],
+"ib": "Kemuliaan diraih dengan cinta kepada Allah dan Rasul-Nya."
+},
+{
+"f": "ps",
+"c": "pu",
+"a": "#1a0b0b",
+"b": "#3d1a12",
+"sc": "fort",
+"k": "Bersama Rasulullah SAW",
+"t": "Pahlawan di Medan Perang",
+"p": [
+"<b>Badar (2 H)</b> tampil dalam duel pembuka dan mengalahkan Walid bin Utbah",
+"<b>Uhud (3 H)</b> tetap bertahan melindungi Nabi SAW saat pasukan muslim terdesak",
+"<b>Khandaq (5 H)</b> menaklukkan Amr bin Abdi Wudd, jagoan Quraisy yang ditakuti",
+"<b>Khaibar (7 H)</b> memimpin penaklukan benteng Yahudi dan mengalahkan Marhab",
+"Riwayat masyhur menyebut ia mengangkat pintu benteng Khaibar yang sangat berat"
+],
+"box": [
+"Ciri kepahlawanan",
+[
+[
+"Pedang",
+"Dzulfiqar"
+],
+[
+"Peran",
+"sering membawa panji"
+],
+[
+"Prinsip",
+"berperang karena Allah, bukan dendam"
+],
+[
+"Absen",
+"Tabuk, atas perintah Nabi"
+]
+]
+],
+"ib": "Keberanian sejati disertai keikhlasan dan pengendalian diri."
+},
+{
+"f": "fi",
+"c": "st",
+"a": "#14110a",
+"b": "#2a2012",
+"sc": "majlis",
+"k": "Abu Bakar, Umar, dan Utsman RA",
+"t": "Masa Tiga Khalifah Sebelumnya",
+"p": [
+"<b>Masa Abu Bakar</b> menjadi anggota musyawarah dan ikut menjaga keamanan Madinah",
+"<b>Masa Umar</b> penasihat dan hakim; mengusulkan <b>peristiwa hijrah</b> sebagai awal kalender Islam",
+"<b>Masa Utsman</b> memberi nasihat, mendukung penyeragaman mushaf",
+"Saat rumah Utsman dikepung, Ali mengirim <b>Hasan dan Husain</b> untuk menjaganya",
+"Setia menjaga persatuan umat selama sekitar 25 tahun"
+],
+"box": [
+"Urutan Khulafaur Rasyidin",
+[
+[
+"Abu Bakar",
+"11–13 H"
+],
+[
+"Umar",
+"13–23 H"
+],
+[
+"Utsman",
+"23–35 H"
+],
+[
+"Ali",
+"35–40 H"
+]
+]
+],
+"ib": "Berbeda posisi tidak menghalangi untuk saling menasihati dan bekerja sama."
+},
+{
+"f": "fi",
+"c": "zi",
+"a": "#08162a",
+"b": "#103a4a",
+"sc": "map",
+"k": "Kekhalifahan",
+"t": "Dibaiat Menjadi Khalifah",
+"p": [
+"Situasi genting setelah terbunuhnya Utsman bin Affan RA pada akhir 35 H",
+"Ali semula <b>enggan</b>, lalu menerima setelah didesak para sahabat dan kaum muslimin",
+"Dibaiat di Masjid Nabawi sebagai <b>khalifah ke-4</b>",
+"Ibu kota dipindahkan dari Madinah ke <b>Kufah</b>, Irak"
+],
+"box": [
+"Alasan memilih Kufah",
+[
+[
+"Dukungan",
+"banyak pendukung Ali"
+],
+[
+"Letak",
+"strategis di tengah wilayah"
+],
+[
+"Politik",
+"lebih mudah menghadapi Syam"
+],
+[
+"Madinah",
+"dijaga dari konflik"
+]
+]
+],
+"ib": "Jabatan adalah amanah yang berat, bukan sesuatu untuk diperebutkan."
+},
+{
+"f": "wu",
+"c": "",
+"a": "#10180f",
+"b": "#243420",
+"sc": "majlis",
+"k": "Pemerintahan",
+"t": "Kebijakan Khalifah Ali",
+"p": [
+"<b>Pejabat</b> mengganti sejumlah gubernur untuk menertibkan pemerintahan",
+"<b>Harta negara</b> menarik kembali tanah dan harta yang dinilai diberikan tidak semestinya",
+"<b>Baitul Mal</b> membagikannya secara adil dan merata kepada kaum muslimin",
+"<b>Hukum</b> menegakkan keadilan tanpa memandang kedudukan",
+"<b>Bahasa</b> mendorong penyusunan ilmu Nahwu agar Al-Qur’an dibaca dengan benar"
+],
+"box": [
+"Teladan keadilan",
+[
+[
+"Kisah",
+"sengketa baju besi dengan seorang non-muslim"
+],
+[
+"Hakim",
+"Syuraih"
+],
+[
+"Putusan",
+"Ali kalah karena saksinya tidak diterima"
+],
+[
+"Sikap",
+"Ali menerima putusan"
+]
+]
+],
+"ib": "Pemimpin pun harus tunduk kepada hukum."
+},
+{
+"f": "fi",
+"c": "zo",
+"a": "#2a1a0e",
+"b": "#6b4524",
+"sc": "desert",
+"k": "Ujian kepemimpinan, bagian 1",
+"t": "Perang Jamal (36 H / 656 M)",
+"p": [
+"<b>Pemicu</b> perbedaan pendapat tentang waktu pelaksanaan <i>qishash</i> pembunuh Utsman",
+"<b>Pandangan Ali</b> keadaan harus dipulihkan dahulu sebelum pelaku diadili",
+"<b>Pihak lain</b> Aisyah RA, Thalhah, dan Zubair menuntut qishash disegerakan",
+"Perundingan hampir berhasil, tetapi <b>provokasi</b> kaum pemberontak memicu pertempuran",
+"Setelah perang, Ali memuliakan Aisyah RA dan mengantarnya kembali ke Madinah"
+],
+"box": [
+"Data peristiwa",
+[
+[
+"Lokasi",
+"dekat Basrah, Irak"
+],
+[
+"Nama",
+"dari unta (jamal) tunggangan Aisyah"
+],
+[
+"Hasil",
+"pasukan Ali menang"
+],
+[
+"Duka",
+"Thalhah dan Zubair wafat"
+]
+]
+],
+"ib": "Tabayun (cek kebenaran) penting agar tidak mudah diadu domba."
+},
+{
+"f": "sp",
+"c": "",
+"a": "#2a0c10",
+"b": "#5c1c1c",
+"sc": "sunset",
+"k": "Ujian kepemimpinan, bagian 2",
+"t": "Perang Shiffin dan Tahkim (37 H / 657 M)",
+"p": [
+"<b>Latar</b> Muawiyah, Gubernur Syam, menunda baiat sampai pembunuh Utsman diadili",
+"Pertempuran sengit terjadi di Shiffin, tepi Sungai Eufrat",
+"Saat terdesak, pihak Muawiyah <b>mengangkat mushaf</b> di ujung tombak, ajakan berdamai",
+"<b>Tahkim</b> (arbitrase) digelar: Abu Musa Al-Asy’ari mewakili Ali, Amr bin Ash mewakili Muawiyah",
+"Hasil tahkim tidak menyelesaikan masalah dan memperdalam perpecahan"
+],
+"box": [
+"Dampak politik",
+[
+[
+"Pendukung Ali",
+"kelak disebut Syiah"
+],
+[
+"Kelompok keluar",
+"Khawarij"
+],
+[
+"Syam",
+"tetap di bawah Muawiyah"
+],
+[
+"Posisi Ali",
+"semakin melemah"
+]
+]
+],
+"ib": "Perselisihan berkepanjangan merugikan seluruh umat."
+},
+{
+"f": "wu",
+"c": "",
+"a": "#0c0f18",
+"b": "#1f2433",
+"sc": "clouds",
+"k": "Ujian kepemimpinan, bagian 3",
+"t": "Khawarij dan Perang Nahrawan",
+"p": [
+"<b>Khawarij</b> berarti “orang-orang yang keluar”; mereka menolak tahkim",
+"Semboyannya <i>La hukma illa lillah</i> (tidak ada hukum selain milik Allah)",
+"Ali menjawab: <b>“Kalimat yang benar, tetapi dimaksudkan untuk kebatilan.”</b>",
+"Mereka mengkafirkan Ali, Muawiyah, dan pihak yang menerima tahkim",
+"Dialog <b>Ibnu Abbas</b> menyadarkan ribuan orang; sisanya diperangi setelah melakukan pembunuhan"
+],
+"box": [
+"Data peristiwa",
+[
+[
+"Tahun",
+"38 H / 658 M"
+],
+[
+"Lokasi",
+"Nahrawan, Irak"
+],
+[
+"Markas awal",
+"Harura"
+],
+[
+"Hasil",
+"Ali menang, dendam tersisa"
+]
+]
+],
+"ib": "Semangat beragama tanpa ilmu dapat melahirkan sikap ekstrem."
+},
+{
+"f": "bk",
+"c": "sl",
+"a": "#03040a",
+"b": "#10131f",
+"sc": "mosque",
+"k": "Akhir perjalanan",
+"t": "Wafatnya Ali bin Abi Thalib",
+"p": [
+"<b>Rencana</b> tiga orang Khawarij hendak membunuh Ali, Muawiyah, dan Amr bin Ash",
+"<b>Tragedi</b> Abdurrahman bin Muljam menebas Ali dengan pedang beracun saat salat Subuh di Masjid Kufah, Ramadan 40 H",
+"<b>Wafat</b> pada 21 Ramadan 40 H (661 M)",
+"<b>Wasiat</b> jangan menyiksa pelaku dan jangan melampaui batas dalam menghukum",
+"<b>Penerus</b> Hasan bin Ali, yang kemudian berdamai dengan Muawiyah (41 H, <i>‘Amul Jama’ah</i>)"
+],
+"box": [
+"Catatan",
+[
+[
+"Lama memimpin",
+"± 4 tahun 9 bulan"
+],
+[
+"Usia",
+"± 63 tahun"
+],
+[
+"Makam",
+"masyhur di Najaf (ada perbedaan riwayat)"
+],
+[
+"Akhir era",
+"Khulafaur Rasyidin"
+]
+]
+],
+"ib": "Bahkan kepada pembunuhnya, Ali tetap memerintahkan keadilan."
+},
+{
+"f": "fi",
+"c": "fin",
+"a": "#0b1230",
+"b": "#7a4a1c",
+"sc": "dawn",
+"k": "Warisan",
+"t": "Warisan Abadi dan Kata Hikmah",
+"p": [
+"<b>Sastra</b> <i>Nahjul Balaghah</i>, kumpulan pidato dan surat yang dinisbatkan kepada Ali",
+"<b>Bahasa</b> peletak dasar ilmu Nahwu bersama Abul Aswad Ad-Du’ali",
+"<b>Hukum</b> keputusan peradilannya menjadi rujukan ulama",
+"<b>Kepemimpinan</b> sederhana, tegas pada diri sendiri, dan berpihak pada keadilan"
+],
+"box": [
+"Hikmah yang dinisbatkan",
+[
+[
+"Ilmu",
+"“Ilmu menjagamu, sedangkan harta harus engkau jaga.”"
+],
+[
+"Manusia",
+"“Saudaramu dalam agama, atau sesamamu dalam penciptaan.”"
+]
+]
+],
+"ib": "Warisan terbaik adalah ilmu dan keteladanan."
+},
+{
+"f": "fl",
+"c": "",
+"a": "#0a1a22",
+"b": "#1c4048",
+"sc": "dawn",
+"k": "Penutup",
+"t": "Ibrah dan Kesimpulan",
+"p": [
+"<b>Cinta ilmu</b> rajin belajar, bertanya, dan mengamalkannya",
+"<b>Berani dan bertanggung jawab</b> membela kebenaran dengan cara yang benar",
+"<b>Amanah dan adil</b> jujur dalam tugas sekecil apa pun",
+"<b>Sederhana</b> tidak berlebihan walaupun mampu atau berkuasa",
+"<b>Jaga persatuan</b> hindari hoaks, fitnah, dan sikap mudah mengkafirkan"
+],
+"box": [
+"Kesimpulan",
+[
+[
+"Pribadi",
+"berilmu, berani, zuhud"
+],
+[
+"Perjuangan",
+"setia sejak awal dakwah"
+],
+[
+"Kepemimpinan",
+"adil di tengah ujian berat"
+]
+]
+],
+"ib": "Meneladani Ali berarti memadukan ilmu, iman, dan akhlak."
+},
+{
+"f": "fi",
+"c": "",
+"a": "#050816",
+"b": "#14224a",
+"sc": "night",
+"k": "Referensi",
+"t": "Rujukan Bacaan",
+"p": [
+"Ali Muhammad Ash-Shallabi, <i>Biografi Ali bin Abi Thalib</i>",
+"Imam As-Suyuthi, <i>Tarikh Al-Khulafa’</i>",
+"Shafiyyurrahman Al-Mubarakfuri, <i>Ar-Rahiq Al-Makhtum</i>",
+"Badri Yatim, <i>Sejarah Peradaban Islam</i>",
+"<i>Shahih Al-Bukhari</i> dan <i>Shahih Muslim</i>"
+],
+"box": null,
+"ib": null,
+"st": "Terima kasih. Wassalamu’alaikum warahmatullahi wabarakatuh"
+}
+];
+const d=document.getElementById("d"),ct=document.getElementById("ct"),pg=document.getElementById("pg");
+const E=S.map(s=>{const e=document.createElement("section");e.className=`s f-${s.f} ${s.c||""}`;e.style.setProperty("--a",s.a);e.style.setProperty("--b",s.b);
+e.innerHTML=`<svg class="sc" viewBox="0 0 1000 500" preserveAspectRatio="xMidYMax slice" aria-hidden="true">${df}${SC[s.sc]()}</svg><div class="tx"><div class="k">${s.k}</div>${s.ar?`<div class="ar" lang="ar">${s.ar}</div>`:""}<h2>${s.t}</h2>${s.st?`<div class="sub">${s.st}</div>`:""}<div class="body${s.box?"":" one"}"><ul>${s.p.map((x,n)=>`<li style="--n:${n}"><span>${x}</span></li>`).join("")}</ul>${s.box?`<aside><h3>${s.box[0]}</h3><dl>${s.box[1].map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join("")}</dl></aside>`:""}</div>${s.ib?`<p class="q"><strong>Ibrah:</strong>${s.ib}</p>`:""}</div>`;
+d.appendChild(e);return e});
+let i=-1;
+function go(n){n=Math.max(0,Math.min(S.length-1,n));if(n===i)return;if(E[i])E[i].classList.remove("on");i=n;const e=E[i];e.classList.add("on");
+e.querySelectorAll("animateMotion").forEach(a=>a.beginElementAt&&a.beginElementAt(.6));
+ct.textContent=`${i+1} / ${S.length}`;pg.style.width=(i+1)/S.length*100+"%"}
+document.getElementById("pv").onclick=()=>go(i-1);
+document.getElementById("nx").onclick=()=>go(i+1);
+document.getElementById("fs").onclick=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen();
+addEventListener("keydown",e=>{const k=e.key;if(k==="ArrowRight"||k==="PageDown"||k===" ")go(i+1);else if(k==="ArrowLeft"||k==="PageUp")go(i-1);else if(k==="Home")go(0);else if(k==="End")go(S.length-1);else if(k==="f"||k==="F")document.getElementById("fs").click()});
+let tx=0;addEventListener("touchstart",e=>tx=e.touches[0].clientX,{passive:true});
+addEventListener("touchend",e=>{const dx=e.changedTouches[0].clientX-tx;if(Math.abs(dx)>50)go(i+(dx<0?1:-1))},{passive:true});
+const fit=()=>d.style.setProperty("--z",Math.min(innerWidth/1280,innerHeight/720));addEventListener("resize",fit);fit();
+go(0);
+</script>
+</body>
+</html>
